@@ -746,19 +746,6 @@
             "changeable": 0
         },
         {
-            "name": "🔰哔哩☪直播",
-            "key": "Bilive",
-            "type": 3,
-            "api": "csp_BiliveAmns",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 0,
-            "style": {
-                "type": "rect",
-                "ratio": 1.433
-            }
-        },
-        {
             "name": "🔰虎牙☪直播",
             "key": "HuyaLive",
             "type": 3,
@@ -779,104 +766,6 @@
             "searchable": 1,
             "quickSearch": 1,
             "changeable": 0
-        },
-        {
-            "name": "🔰哔哩☪合集",
-            "key": "BiliHeji",
-            "type": 3,
-            "api": "csp_BiliAmns",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 0,
-            "ext": "BiliHeji",
-            "style": {
-                "type": "rect",
-                "ratio": 1.433
-            }
-        },
-        {
-            "name": "🔰哔哩☪歌曲",
-            "key": "BiliGequ",
-            "type": 3,
-            "api": "csp_BiliAmns",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 0,
-            "ext": "BiliGequ",
-            "style": {
-                "type": "rect",
-                "ratio": 1.433
-            }
-        },
-        {
-            "name": "🔰哔哩☪戏曲",
-            "key": "BiliXiqu",
-            "type": 3,
-            "api": "csp_BiliAmns",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 0,
-            "ext": "BiliXiqu",
-            "style": {
-                "type": "rect",
-                "ratio": 1.433
-            }
-        },
-        {
-            "name": "🔰教育☪少儿",
-            "key": "BiliSer",
-            "type": 3,
-            "api": "csp_BiliAmns",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 0,
-            "ext": "BiliSer",
-            "style": {
-                "type": "rect",
-                "ratio": 1.433
-            }
-        },
-        {
-            "name": "🔰教育☪小学",
-            "key": "BiliXxue",
-            "type": 3,
-            "api": "csp_BiliAmns",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 0,
-            "ext": "BiliXxue",
-            "style": {
-                "type": "rect",
-                "ratio": 1.433
-            }
-        },
-        {
-            "name": "🔰教育☪初中",
-            "key": "BiliCzong",
-            "type": 3,
-            "api": "csp_BiliAmns",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 0,
-            "ext": "BiliCzong",
-            "style": {
-                "type": "rect",
-                "ratio": 1.433
-            }
-        },
-        {
-            "name": "🔰教育☪高中",
-            "key": "BiliGzong",
-            "type": 3,
-            "api": "csp_BiliAmns",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 0,
-            "ext": "BiliGzong",
-            "style": {
-                "type": "rect",
-                "ratio": 1.433
-            }
         },
         {
             "name": "🔰酷狗☪音乐",
