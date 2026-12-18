@@ -254,17 +254,6 @@
       }
     },
 	{
-      "key": "快映fox",
-      "name": "🔰快映☪影视",
-      "type": 3,
-      "api": "csp_AppFox",
-	  "jar": "https://gh-proxy.com/https://github.com/zxf2007pk/shenlong/blob/main/jar/潇洒.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "https://www.pjb777.top/ky4kbgq7b273.json"
-    },
-	{
             "key": "金牌影视",
             "name": "🔰金牌☪影视",
             "type": 3,
@@ -272,22 +261,6 @@
 		    "jar": "https://gh-proxy.com/https://github.com/zxf2007pk/shenlong/blob/main/jar/潇洒.jar",
             "ext": "https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.jiabaide.cn"
     },
-    {
-			"key": "蓝鹰",
-			"name": "🔰蓝鹰☪影视",
-			"type": 3,
-			"api": "csp_AppQi",
-		    "jar": "https://gh-proxy.com/https://github.com/zxf2007pk/shenlong/blob/main/jar/潇洒.jar",
-			"searchable": 1,
-			"changeable": 1,
-			"ext": {
-				"url": "http://103.217.190.91:5566",
-				"dataKey": "hagYExMdMkeWfemK",
-				"dataIv": "hagYExMdMkeWfemK",
-				"init": "initV122",
-				"ua": "okhttp/3.10.0"
-			}
-	},
     {
             "key": "马猴影视",
             "name": "🔰马猴☪影视",
@@ -317,17 +290,6 @@
       "ext": "https://qpcj.69mini.com/api.php/app/"
     },	
     {
-      "key": "电影天堂",
-      "name": "🔰天堂☪影视",
-      "type": 1,
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "timeout": 10
-        },
-        {
             "name": "🔰瓜子☪影视",
             "key": "Guazi",
             "type": 3,
